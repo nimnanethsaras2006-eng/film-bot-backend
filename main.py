@@ -2,9 +2,9 @@ import os
 from telebot import TeleBot
 
 # BotFather ගෙන් ලැබුණු API Token එක මෙතනට දාන්න
-BOT_TOKEN = 'ඔයාගේ_BOT_TOKEN_EKA'
+BOT_TOKEN = '8719483458:AAF0UpoZ4TaxxRJouonQmGyg3Z43ZA53Fn8'
 # ඔයාගේ User ID එක මෙතනට දාන්න
-ADMIN_ID = 'ඔයාගේ_USER_ID_EKA'
+ADMIN_ID = '1761592009'
 
 bot = TeleBot(BOT_TOKEN)
 
